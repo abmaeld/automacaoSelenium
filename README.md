@@ -53,8 +53,9 @@ Para recuperar todos os DOMs do mês específico (ex Janeiro)
 curl -X GET "http://localhost:8000/api/doms/Janeiro"
 ```
 ### execução gravada
+*clique para assistir*
 [![video_execucao_temp](https://img.youtube.com/vi/ViE4HoIzLPc/0.jpg)](https://www.youtube.com/watch?v=ViE4HoIzLPc)
-*clique para assistir, leia a descrição
+*aviso: Esse teste foi executado usando uma rede lenta, pois o IP da minha rede principal está temporariamente bloquado por excesso de requisições (testes e retestes). Tanto a performance, velocidade como algumas exceções não ocorrerão em condições normais.*
 
 ### para rodar teste
 
