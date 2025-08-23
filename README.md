@@ -24,8 +24,6 @@ Para instalar as dependências execute o comando do instalador de pacotes do pyt
 
 ```python main.py -m Corrente```;  ```python main.py -m passado```; ```python main.py -m Ultimo``` 
 
-[![video_execucao_temp](https://img.youtube.com/vi/ViE4HoIzLPc/0.jpg)](https://www.youtube.com/watch?v=ViE4HoIzLPc)
-
 ### para rodar apenas api
 ```python main.py --api```
 *para executar apenas a api do projeto ex: rodou uma vez a api foi iniciada, e agora quer fazer um novo teste direto na api ou apenas quer consultar os dados*
@@ -54,6 +52,9 @@ Para recuperar todos os DOMs do mês específico (ex Janeiro)
 ```
 curl -X GET "http://localhost:8000/api/doms/Janeiro"
 ```
+### execução gravada
+[![video_execucao_temp](https://img.youtube.com/vi/ViE4HoIzLPc/0.jpg)](https://www.youtube.com/watch?v=ViE4HoIzLPc)
+*clique para assistir, leia a descrição
 
 ### para rodar teste
 
